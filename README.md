@@ -7,6 +7,7 @@ Feel free to add and message me on [linkedin](https://www.linkedin.com/in/thomas
 ### ⚡ Recent Projects:
   * [Frigid Blackwaters](http://frigidblackwaters.com/)
   * [Pragmatica](https://pragmatica.ca/)
+  * [World Archiver](https://www.worldarchiver.net/)
 
 
 <!--
